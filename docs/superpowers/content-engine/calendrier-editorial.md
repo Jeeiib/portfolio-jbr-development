@@ -49,8 +49,8 @@ Règles de rédaction, non négociables : minimum 800 mots utiles, structure en 
 - [x] **Nom de domaine et adresse email professionnelle : les erreurs qui coûtent cher plus tard**
   Intention : « nom de domaine site internet TPE ». Angle : ce qui se passe quand le nom de domaine est enregistré au nom du prestataire plutôt que du client, et ce qu'une adresse email pro change pour la crédibilité face à une boîte gmail générique. Maillage : /brief, /tarifs. Publié le 30/11/2026.
 
-- [ ] **Votre site s'affiche mal sur mobile : ce qu'il faut vérifier en deux minutes**
-  Intention : « site internet pas adapté mobile ». Angle : le test simple à faire soi-même depuis son téléphone, et ce qui distingue un vrai site responsive d'un site qui s'affiche juste en plus petit. Maillage : /tarifs, /brief.
+- [x] **Votre site s'affiche mal sur mobile : ce qu'il faut vérifier en deux minutes**
+  Intention : « site internet pas adapté mobile ». Angle : le test simple à faire soi-même depuis son téléphone, et ce qui distingue un vrai site responsive d'un site qui s'affiche juste en plus petit. Maillage : /tarifs, /brief. Publié le 14/12/2026.
 
 - [ ] **React, Next.js ou WordPress : pourquoi la technologie derrière votre site vous concerne un peu**
   Intention : « quelle technologie pour mon site internet ». Angle : démystifier le choix technique pour un client qui n'y connaît rien ; ce qui compte réellement pour lui (vitesse, sécurité, coût de maintenance dans le temps) contre ce qui ne change rien à son usage. Maillage : /services/freelance-react-nextjs, /tarifs.
