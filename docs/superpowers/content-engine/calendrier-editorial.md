@@ -46,8 +46,8 @@ Règles de rédaction, non négociables : minimum 800 mots utiles, structure en 
 - [x] **Freelance low-cost ou site sur mesure : comment repérer la différence avant de signer**
   Intention : « freelance pas cher site internet ». Angle : s'appuyer sur les trois segments déjà affichés sur /tarifs (DIY, freelance low-cost, sur mesure) pour expliquer ce qui distingue concrètement un thème habillé vite fait d'un site développé proprement, et comment le vérifier avant de signer. Maillage : /tarifs, /brief. Publié le 23/11/2026.
 
-- [ ] **Nom de domaine et adresse email professionnelle : les erreurs qui coûtent cher plus tard**
-  Intention : « nom de domaine site internet TPE ». Angle : ce qui se passe quand le nom de domaine est enregistré au nom du prestataire plutôt que du client, et ce qu'une adresse email pro change pour la crédibilité face à une boîte gmail générique. Maillage : /brief, /tarifs.
+- [x] **Nom de domaine et adresse email professionnelle : les erreurs qui coûtent cher plus tard**
+  Intention : « nom de domaine site internet TPE ». Angle : ce qui se passe quand le nom de domaine est enregistré au nom du prestataire plutôt que du client, et ce qu'une adresse email pro change pour la crédibilité face à une boîte gmail générique. Maillage : /brief, /tarifs. Publié le 30/11/2026.
 
 - [ ] **Votre site s'affiche mal sur mobile : ce qu'il faut vérifier en deux minutes**
   Intention : « site internet pas adapté mobile ». Angle : le test simple à faire soi-même depuis son téléphone, et ce qui distingue un vrai site responsive d'un site qui s'affiche juste en plus petit. Maillage : /tarifs, /brief.
