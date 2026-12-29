@@ -6,21 +6,21 @@ Portfolio professionnel de Jean-Baptiste Renart, développeur web freelance.
 
 - **Framework** : Next.js 16
 - **Styling** : Tailwind CSS v4
-- **Typo** : Space Grotesk
+- **Typo** : Space Grotesk et JetBrains Mono
 - **i18n** : next-intl (FR/EN)
 - **Déploiement** : Vercel
 
 ## Développement
 
 ```bash
-npm install
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 ## Production
 
 ```bash
-npm run build
+pnpm build
 ```
 
 ## Contact
