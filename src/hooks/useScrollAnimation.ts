@@ -53,12 +53,3 @@ export function useScrollAnimation<T extends HTMLElement = HTMLDivElement>(
 
   return { ref, isVisible };
 }
-
-// Hook for staggered children animations
-export function useStaggerAnimation(
-  itemCount: number,
-  baseDelay: number = 100
-) {
-  const getDelay = (index: number) => `${index * baseDelay}ms`;
-  return { getDelay };
-}

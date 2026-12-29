@@ -11,7 +11,7 @@ cloud ; aucun Mac n'est nécessaire.
 ## Installer
 
 ```bash
-pnpm install --frozen-lockfile     # pnpm, pas npm, malgré le README
+pnpm install --frozen-lockfile     # pnpm, pas npm
 ```
 
 ## Choisir selon ce qui a changé

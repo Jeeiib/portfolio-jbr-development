@@ -14,5 +14,3 @@ export const siteConfig = {
     maintenance: { monthly: 79, currency: "EUR" as const },
   },
 } as const;
-
-export type SiteConfig = typeof siteConfig;

@@ -3,7 +3,6 @@
     "projects": "Projets",
     "services": "Services",
     "about": "À propos",
-    "faq": "FAQ",
     "contact": "Contact",
     "tarifs": "Tarifs",
     "estimate": "Estimer mon projet",
@@ -31,11 +30,8 @@
     "title": "Ils m'ont fait confiance",
     "subtitle": "Trois projets livrés, trois patrons qui racontent. Les avis sont publics et vérifiables sur Google.",
     "viewProject": "Voir le projet",
-    "visitSite": "Site",
-    "backToHome": "Retour à l'accueil",
     "techStack": "Stack technique",
     "visitOnlineSite": "Visiter le site",
-    "viewCode": "Voir le code",
     "backToProjects": "Retour aux projets",
     "aboutProject": "À propos du projet",
     "otherProjects": "Autres projets",
@@ -77,24 +73,6 @@
     "resultLabel": "Résultat",
     "viewReview": "Lire l'avis sur Google",
     "ownProduct": "Mon propre produit"
-  },
-  "about": {
-    "label": "À propos",
-    "title": "Du sens du service au code",
-    "paragraph1": "Après plusieurs années dans l'hôtellerie de luxe — notamment comme concierge dans un boutique hôtel 5 étoiles à Paris — j'ai appris une chose essentielle :",
-    "paragraph1Highlight": "comprendre le client avant tout.",
-    "paragraph2": "Aujourd'hui développeur web, je mets cette exigence au service de vos projets digitaux. J'écoute, je comprends, puis je code exactement ce dont vous avez besoin.",
-    "paragraph3": "Le sens du service client + la maîtrise technique : c'est ma double casquette, et",
-    "paragraph3Highlight": "votre avantage.",
-    "badge": "Double casquette",
-    "badgeSub": "Service + Technique",
-    "photo": "Photo à venir",
-    "learnMore": "Découvrir mon parcours",
-    "stats": {
-      "reviews": "Avis Google",
-      "satisfaction": "Satisfaction",
-      "response": "Réponse"
-    }
   },
   "contact": {
     "label": "Contact",
@@ -197,11 +175,6 @@
     "backHome": "Retour à l'accueil",
     "tag": "Erreur 404 — page hors plan"
   },
-  "metadata": {
-    "title": "Jean-Baptiste Renart | JBR Development",
-    "description": "Développeur web freelance - Je conçois vos applications web sur mesure. Sites vitrines, applications web, landing pages pour PME et entrepreneurs.",
-    "ogDescription": "Votre vision, mon code, votre levier de croissance."
-  },
   "servicesHub": {
     "label": "Services",
     "title": "Mes services",
@@ -228,15 +201,9 @@
         "title": "Application Web Sur Mesure",
         "description": "Développement d'applications web métier : dashboards, outils internes, intégrations API. Solutions adaptées à vos besoins."
       }
-    },
-    "cta": {
-      "title": "Un projet en tête ?",
-      "description": "Discutons de vos besoins et voyons comment je peux vous aider.",
-      "button": "Demander un devis gratuit"
     }
   },
   "landingCommon": {
-    "googleReviews": "avis Google",
     "cta": {
       "quote": "Demander un devis gratuit",
       "projects": "Voir mes projets"
@@ -1059,9 +1026,7 @@
     "ui": {
       "next": "Suivant",
       "previous": "Précédent",
-      "submit": "Envoyer",
       "stepOf": "Étape {current} sur {total}",
-      "optional": "facultatif",
       "edit": "Modifier",
       "other": "Autre",
       "backToSummary": "Retour au récapitulatif",
@@ -1083,19 +1048,14 @@
     },
     "validation": {
       "required": "Ce champ est obligatoire.",
-      "maxLength": "Ce champ ne doit pas dépasser {max} caractères.",
       "invalidEmail": "Veuillez entrer une adresse email valide.",
-      "invalidUrl": "Veuillez entrer une adresse web valide (ex : https://www.exemple.fr).",
-      "fileTooLarge": "Ce fichier dépasse la taille maximale autorisée (5 Mo).",
-      "fileTypeNotAllowed": "Ce type de fichier n'est pas accepté. Formats acceptés : PDF, PNG, JPG, WEBP.",
-      "maxFilesReached": "Vous avez atteint le nombre maximum de fichiers (5)."
+      "invalidUrl": "Veuillez entrer une adresse web valide (ex : https://www.exemple.fr)."
     },
     "draft": {
       "resumeTitle": "Reprendre votre brief",
       "resumeMessage": "Vous avez commencé un brief il y a peu. Souhaitez-vous le reprendre là où vous en étiez ?",
       "resume": "Reprendre",
-      "restart": "Recommencer",
-      "expired": "Votre brouillon a expiré. Vous allez repartir de zéro."
+      "restart": "Recommencer"
     },
     "confirmation": {
       "title": "Brief envoyé !",
@@ -1281,7 +1241,6 @@
     "empty": "Les premiers articles arrivent. En attendant, décrivez-moi votre projet : je réponds sous 24 h.",
     "sommaireTitle": "Plan de l'article",
     "backToList": "Tous les conseils",
-    "publishedOn": "Publié le",
-    "readingHint": "Une question en tête pendant la lecture ? Le brief prend trois minutes."
+    "publishedOn": "Publié le"
   }
 }

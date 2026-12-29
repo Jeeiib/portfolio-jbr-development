@@ -16,12 +16,12 @@ dans `src/app/api`, qui reprennent la palette sombre.
 
 ## Typographie
 
-Space Grotesk. Pas de police supplémentaire sans raison.
+Space Grotesk pour les textes et les titres, JetBrains Mono pour les annotations. Pas de police supplémentaire sans raison.
 
 ## Composants
 
 - `src/components/sections` (page d'accueil), `ui` (navigation, formulaire, thème, langue), `brief` (questionnaire),
-  `conseils`, `tarifs`, `hero`.
+  `conseils`, `tarifs`, `hero`, `about`, `landing`.
 - Tailwind v4, animations GSAP (`Reveal`, `ChantierScene`), icônes `react-icons`, jamais d'emoji comme icône.
 - Thème par `data-theme`, posé avant le rendu par `public/scripts/theme-init.js`.
 
