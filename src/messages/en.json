@@ -3,7 +3,6 @@
     "projects": "Projects",
     "services": "Services",
     "about": "About",
-    "faq": "FAQ",
     "contact": "Contact",
     "tarifs": "Pricing",
     "estimate": "Estimate my project",
@@ -31,11 +30,8 @@
     "title": "They trusted me",
     "subtitle": "Three delivered projects, three business owners who tell the story. Reviews are public and verifiable on Google.",
     "viewProject": "View project",
-    "visitSite": "Site",
-    "backToHome": "Back to home",
     "techStack": "Tech stack",
     "visitOnlineSite": "Visit site",
-    "viewCode": "View code",
     "backToProjects": "Back to projects",
     "aboutProject": "About the project",
     "otherProjects": "Other projects",
@@ -77,24 +73,6 @@
     "resultLabel": "Result",
     "viewReview": "Read the review on Google",
     "ownProduct": "My own product"
-  },
-  "about": {
-    "label": "About",
-    "title": "From hospitality to code",
-    "paragraph1": "After several years in luxury hospitality — including as a concierge at a 5-star boutique hotel in Paris — I learned one essential thing:",
-    "paragraph1Highlight": "understand the client first.",
-    "paragraph2": "Now a web developer, I bring that same standard to your digital projects. I listen, I understand, then I code exactly what you need.",
-    "paragraph3": "Customer service mindset + technical expertise: that's my dual skill set, and",
-    "paragraph3Highlight": "your advantage.",
-    "badge": "Dual expertise",
-    "badgeSub": "Service + Technical",
-    "photo": "Photo coming soon",
-    "learnMore": "Discover my journey",
-    "stats": {
-      "reviews": "Google Reviews",
-      "satisfaction": "Satisfaction",
-      "response": "Response"
-    }
   },
   "contact": {
     "label": "Contact",
@@ -197,11 +175,6 @@
     "backHome": "Back to home",
     "tag": "Error 404 — off the blueprint"
   },
-  "metadata": {
-    "title": "Jean-Baptiste Renart | JBR Development",
-    "description": "Freelance web developer - I build custom web applications. Showcase websites, web apps, landing pages for SMEs and entrepreneurs.",
-    "ogDescription": "Your vision, my code, your growth lever."
-  },
   "servicesHub": {
     "label": "Services",
     "title": "My services",
@@ -228,15 +201,9 @@
         "title": "Custom Web Application",
         "description": "Business web application development: dashboards, internal tools, API integrations. Solutions tailored to your needs."
       }
-    },
-    "cta": {
-      "title": "Have a project in mind?",
-      "description": "Let's discuss your needs and see how I can help.",
-      "button": "Get a free quote"
     }
   },
   "landingCommon": {
-    "googleReviews": "Google reviews",
     "cta": {
       "quote": "Get a free quote",
       "projects": "View my projects"
@@ -1059,9 +1026,7 @@
     "ui": {
       "next": "Next",
       "previous": "Previous",
-      "submit": "Submit",
       "stepOf": "Step {current} of {total}",
-      "optional": "optional",
       "edit": "Edit",
       "other": "Other",
       "backToSummary": "Back to summary",
@@ -1083,19 +1048,14 @@
     },
     "validation": {
       "required": "This field is required.",
-      "maxLength": "This field must not exceed {max} characters.",
       "invalidEmail": "Please enter a valid email address.",
-      "invalidUrl": "Please enter a valid web address (e.g.: https://www.example.com).",
-      "fileTooLarge": "This file exceeds the maximum allowed size (5 MB).",
-      "fileTypeNotAllowed": "This file type is not accepted. Accepted formats: PDF, PNG, JPG, WEBP.",
-      "maxFilesReached": "You have reached the maximum number of files (5)."
+      "invalidUrl": "Please enter a valid web address (e.g.: https://www.example.com)."
     },
     "draft": {
       "resumeTitle": "Resume your brief",
       "resumeMessage": "You started a brief recently. Would you like to pick up where you left off?",
       "resume": "Resume",
-      "restart": "Start over",
-      "expired": "Your draft has expired. You will start from scratch."
+      "restart": "Start over"
     },
     "confirmation": {
       "title": "Brief sent!",
@@ -1281,7 +1241,6 @@
     "empty": "The first articles are on their way. In the meantime, tell me about your project: I reply within 24 hours.",
     "sommaireTitle": "In this article",
     "backToList": "All advice",
-    "publishedOn": "Published on",
-    "readingHint": "A question while reading? The brief takes three minutes."
+    "publishedOn": "Published on"
   }
 }
