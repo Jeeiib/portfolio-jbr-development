@@ -68,16 +68,9 @@ export default function StructuredData({ locale = "fr" }: StructuredDataProps) {
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: "7 Rue Nicot",
       addressLocality: "Lambersart",
       addressRegion: "Hauts-de-France",
-      postalCode: "59130",
       addressCountry: "FR",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 50.6478,
-      longitude: 3.0253,
     },
     areaServed: [
       {
@@ -147,7 +140,6 @@ export default function StructuredData({ locale = "fr" }: StructuredDataProps) {
       "@type": "PostalAddress",
       addressLocality: "Lambersart",
       addressRegion: "Hauts-de-France",
-      postalCode: "59130",
       addressCountry: "FR",
     },
     worksFor: {
